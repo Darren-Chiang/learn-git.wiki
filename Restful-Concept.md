@@ -2,48 +2,30 @@
 REST : Representational State Transfer  
 
 REST is an architectural style that defines a set of constraints to be used for creating web services, and a Web services that conform to the REST architectural style can be called Restful.  
- 
-Here is an example is use RESTful api and non-RESTful API.   
+
+Here is an example is use RESTful architecture and non-RESTful architecture.   
 
   | process           | Restful            | non-Restful     |
   | :--------------   | :----------------  | :-------------- |
-  | Get users data    | /GET /users        | /getAllUsers    |
-  | Get user data     | /GET /user/1       | /getUser/1      |
-  | Add user          | /POST /user        | /createUser     |
-  | Update user data  | /PUT /user/1       | /updateUser/1   |
-  | Delete user       | /DELETE /user/1    | /deleteUser/1   |   
+  | Get user data     | GET /user/1       | /getUser/1      |
+  | Add user          | POST /user        | /createUser     |
+  | Delete user       | DELETE /user/1    | /deleteUser/1   |  
 
-
-The difference between RESTful and non-RESTful api is that restful api use HTTP protocol to reach
-* Simple and clear resource URI  
-* Make good use of HTTP Verb to operations on resources
-
-
+  
 The best way to understand the RESTful architecture is to understand what the phrase Representational State Transfer means.
 
 * Resources :  
-"Resource" is an entity on the network, it can be a text, a picture, a song, even it can be a service. You can link to it with a URI.
+"Resource" is an entity on the network, it can be a text, a picture, a song, even it can be a service. You can point to it with a URI. Each resource corresponds to a specific URI. To get this resource, access its URI. So the URI becomes the address of each resource or a unique identifier.
 
-  http://wsfdl.com/architecture/2017/02/28/%E7%90%86%E8%A7%A3_Restful_API.html  
+* Representation :  
+A "resource" is an information entity. It can have many different external manifestations. The form in which we present the "resources" is called its "Representation". For example, text can be expressed in txt format, or in HTML format, XML format, or JSON format.
 
-* Identification of resources :  
-Unified interface(Restful API) is the most important feature of REST architecture. The core concept of a unified interface is resources. Everying which you can name can be called resource, like a text, an image, or even a service.  
+* State Transfer :  
+Accessing a website represents an interactive process between the client and the server. In this process, basically, data and state changes will happen. If the client wants to operate the server, it must be "state transfer" on the server side by some means (such as using the HTTP protocol).
 
-* Manipulation of resources through representations :  
-Representation is expression of the resource. For example the representation of image resource can be JPEG.
-
-* Self-descriptive messages:  
-  Use standard methods (such as HTTP methods) and media types (such as HTTP content types) to represent the type of operation.    
-
-* Hypermedia as the engine of application state :  
-The state of the application is determined by the request, that is, the client changes the state of the application by sending a request.
-
-* Resources and Resource Identifiers - 
-
-    All Entities in the REST system architecture are identified and defined using globally unique Resource Identifiers.  
-  
-* Representations - Representations to indicate the current state of this resource.  
-
+So RESTful architecture is
+* Use URI represents resource  
+* Make good use of HTTP Verb to operations on resources
 
 ## Architectural constraints
   There has six guiding constraints define a RESTful system.  
@@ -106,7 +88,7 @@ Web service APIs that adhere to the REST architectural constraints are called RE
 ## Reference
 https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm
 
-https://ghe.int.vertivco.com/yuhsu/Git_Learn2/wiki/RESTful  
+https://github.com/aisuhua/restful-api-design-references
 
 http://www.infoq.com/cn/articles/understanding-restful-style/#anch131302  
 
