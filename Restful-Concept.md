@@ -1,8 +1,24 @@
 ##  REST and Restful
-  * REST : Representational State Transfer is an architectural style that defines a set of constraints to be used for creating web services. 
+REST : Representational State Transfer  
 
-  * RESTful : Web services that conform to the REST architectural style can be called Restful.  
+REST is an architectural style that defines a set of constraints to be used for creating web services, and a Web services that conform to the REST architectural style can be called Restful.  
  
+Here is an example is use RESTful api and non-RESTful API.   
+
+
+  | process           | Restful            | non-Restful     |
+  | :--------------   | :----------------  | :-------------- |
+  | Get users data    | /GET /users        | /getAllUsers    |
+  | Get user data     | /GET /user/1       | /getUser/1      |
+  | Add user          | /POST /user        | /createUser     |
+  | Update user data  | /PUT /user/1       | /updateUser/1   |
+  | Delete user       | /DELETE /user/1    | /deleteUser/1   |   
+
+
+The difference between restful and non-restful is restful api use HTTP protocol(GET/POST/PUT/DELETE) to reach
+* Simple and clear resource URI  
+* Make good use of HTTP Verb to operations on resources
+
 ## REST
   http://wsfdl.com/architecture/2017/02/28/%E7%90%86%E8%A7%A3_Restful_API.html  
 
@@ -80,16 +96,6 @@ Web service APIs that adhere to the REST architectural constraints are called RE
     safe : Intended only for information retrieval and should not change the state of the server.  
     idempotent : The status of the resource is the same whether the process is one or more times.  
 
-
-* RESTful API and non-RESTful   
-
-    | process           | Restful            | non-Restful     |
-    | :--------------   | :----------------  | :-------------- |
-    | Get users data    | /GET /users        | /getAllUsers    |
-    | Get user data     | /GET /user/1       | /getUser/1      |
-    | Add user          | /POST /user        | /createUser     |
-    | Update user data  | /PUT /user/1       | /updateUser/1   |
-    | Delete user       | /DELETE /user/1    | /deleteUser/1   |   
 
 
 
