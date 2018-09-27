@@ -5,7 +5,6 @@ REST is an architectural style that defines a set of constraints to be used for 
  
 Here is an example is use RESTful api and non-RESTful API.   
 
-
   | process           | Restful            | non-Restful     |
   | :--------------   | :----------------  | :-------------- |
   | Get users data    | /GET /users        | /getAllUsers    |
@@ -15,11 +14,16 @@ Here is an example is use RESTful api and non-RESTful API.
   | Delete user       | /DELETE /user/1    | /deleteUser/1   |   
 
 
-The difference between RESTful and non-RESTful api is that restful api use HTTP protocol(GET/POST/PUT/DELETE) to reach
+The difference between RESTful and non-RESTful api is that restful api use HTTP protocol to reach
 * Simple and clear resource URI  
 * Make good use of HTTP Verb to operations on resources
 
-## REST
+
+The best way to understand the RESTful architecture is to understand what the phrase Representational State Transfer means.
+
+* Resources :  
+"Resource" is an entity on the network, it can be a text, a picture, a song, even it can be a service. You can link to it with a URI.
+
   http://wsfdl.com/architecture/2017/02/28/%E7%90%86%E8%A7%A3_Restful_API.html  
 
 * Identification of resources :  
@@ -100,7 +104,7 @@ Web service APIs that adhere to the REST architectural constraints are called RE
 
 
 ## Reference
-[Architectural Styles and the Design of Network-based Software Architectures.pdf](https://ghe.int.vertivco.com/dchiang/Darren-Github/files/535/Architectural.Styles.and.the.Design.of.Network-based.Software.Architectures.pdf)
+https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm
 
 https://ghe.int.vertivco.com/yuhsu/Git_Learn2/wiki/RESTful  
 
