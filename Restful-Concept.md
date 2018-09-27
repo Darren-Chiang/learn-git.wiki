@@ -15,7 +15,7 @@ Here is an example is use RESTful api and non-RESTful API.
   | Delete user       | /DELETE /user/1    | /deleteUser/1   |   
 
 
-The difference between restful and non-restful is restful api use HTTP protocol(GET/POST/PUT/DELETE) to reach
+The difference between RESTful and non-RESTful api is that restful api use HTTP protocol(GET/POST/PUT/DELETE) to reach
 * Simple and clear resource URI  
 * Make good use of HTTP Verb to operations on resources
 
