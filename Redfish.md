@@ -47,6 +47,8 @@ The Chassis collection contains resources that represent the physical aspects of
 
 ## Common properties
 
+https://redfish.dmtf.org/redfish/mockups/v1/866
+
   |Property             | Descrtpitons                                          |
   | ------------------- | ----------------------------------------------------- |
   | @odata.type         | which is used to find the schema that defines this resource |  
