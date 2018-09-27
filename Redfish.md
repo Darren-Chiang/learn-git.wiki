@@ -1,24 +1,37 @@
 ## What is Redfish 
-   Redfish is a management standard using a data model representation inside of a hypermedia RESTful interface. The model is expressed in terms of standard, machine-readable Schema, with the payload of the messages being expressed in JSON.  
-     
-The Redfish Schema is defined in two formats. It is defined in the OData Common Schema Definition Language (CSDL), so generic OData tools and applications can interpret it. The schema is also defined in the JSON Schema format for other environments, such as Python scripts, JavaScript code, and visualization.  
+Redfish is a management standard using a data model representation inside of a hypermedia RESTful interface. The model is expressed in terms of standard, machine-readable Schema, with the payload of the messages being expressed in JSON. The protocol itself leverages OData v4. Since it is a hypermedia API, it is capable of representing a variety of implementations via a consistent interface. It has mechanisms for managing data center resources, handling events, long lived tasks and discovery as well.  
+
+## Why REST, HTTP and JSON?
+REST: The API architecture
+* Rapidly replacing SOAP 
+ 
+HTTPS: The Web protocol
+* Well-understood by admins
+* Known security model
+* Known network configuration  
+
+JSON: Modern data format
+* Human-readable
+* Simpler than XML
+* Modern language support
 
 ## URIs
  
 Redfish is a hypermedia API. That means that you get to all the resources through URLs returned from other resources.   
 A URI is used to identify a resource, including the base service and all Redfish resources.
-Each unique instance of a resource shall be identified by a URI. 
+ 
   * Example:   
         ` https://mgmt.vendor.com/redfish/v1/Systems/1 ` 
        * The first part is the scheme and authority portion (https:<span></span>//mgmt.vendor.com).
        * The second part is the root service and version (/redfish/v1/).
        * The third part is the unique resource path (Systems/1).
 
-(DLETE)
-_## Basic Concepts_
-_In Redfish, all resources are linked from a ServiceEntry point (root), which is always located at URL:```/redfish/v1```._
+## Basic Concepts
+The resource format is defined by a Schema. Each resource has a specific format that is specified in the Redfish Schema that the client can use to determine the semantics about the resource.
 
-_Major resource types are structured in “collections” to allow for standalone, multi‐node, or aggregated rack‐level systems. Additional related resources fan out from members within these collections._
+The Redfish Schema is defined in two formats: an OData-Schema format and a JSON Schema format. It is defined in the OData Schema format (CSDL) so that generic OData tools and applications can interpret it. It is defined in the JSON Schema format for other environments - like Python scripts, JavaScript code and visualization.  
+
+Schema index : https://redfish.dmtf.org/redfish/schema_index
 
 
 ## Collections
