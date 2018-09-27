@@ -67,7 +67,9 @@ Redfish has two kinds of versioning - the version of the protocol and the versio
 Each resource has a resource type definition. Resource types are defined in versioned namespaces. Each resource instance has the type represented using the OData type annotation "@odata.type". The value of the type annotation is the URI of the resource type, including the versioned namespace. So when you see "@odata.type" : "#ServiceRoot.1.0.0.ServiceRoot", you are dealing with a resource that adheres to the ServiceRoot type definition, defined in 1.0.0 version of the ServiceRoot schema. The corresponding schema file would be located at /schema /v1/ServiceRoot in the Redfish schema repository. So the full URI for the type would be "/schema /v1/ServiceRoot#ServiceRoot.1.0.0.ServiceRoot. The schema file may contain other types used by in the resource type definition (for example, structured types and enums), which would have the same resource path but the fragment would describe a different type definition, typically within the same namespace.
 
 
-
+https://redfish.dmtf.org/redfish/mockups/v1/866  
+https://www.dmtf.org/sites/default/files/standards/documents/DSP2046_2018.2_0.pdf  
+https://www.dmtf.org/sites/default/files/standards/documents/DSP0266_1.5.0.pdf  
 https://www.dmtf.org/sites/default/files/standards/documents/DSP2044_1.0.0.pdf
 https://www.dmtf.org/sites/default/files/DSP2044%20Redfish%20%E7%99%BD%E7%9A%AE%E4%B9%A6%201.0.0.pdf
 
